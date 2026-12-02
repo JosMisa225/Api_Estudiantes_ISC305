@@ -68,4 +68,10 @@ class EstudianteController extends Controller
         $estudiante->save();
         return response()->json($estudiante, 200);
     }
+
+    public function destroy(int $id) {
+        $estudiante = Estudiante::findOrFail($id);
+        $estudiante->delete();
+        return response() -> noContent();
+    }
 }
