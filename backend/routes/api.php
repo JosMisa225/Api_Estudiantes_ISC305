@@ -25,5 +25,6 @@ Route::middleware(['auth:sanctum', 'throttle:60,1'])
 
         Route::put('/estudiantes/{id}', [EstudianteController::class, 'update'])->whereNumber('id');
 
+       
         Route::delete('/estudiantes/{id}', [EstudianteController::class, 'destroy'])->whereNumber('id');
     });
